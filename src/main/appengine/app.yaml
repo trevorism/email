@@ -1,6 +1,6 @@
 runtime: java25
 service: email
-entrypoint: java -jar email-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar email-all.jar
 handlers:
   - url: /.*
     secure: always
