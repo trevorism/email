@@ -5,6 +5,7 @@ import com.trevorism.PropertiesProvider
 import com.trevorism.http.HeadersHttpResponse
 import com.trevorism.http.util.HeadersHttpClientResponseHandler
 import com.trevorism.model.Mail
+import groovy.transform.TypeChecked
 import org.apache.hc.client5.http.classic.methods.HttpPost
 import org.apache.hc.client5.http.entity.mime.MultipartEntityBuilder
 import org.apache.hc.client5.http.impl.classic.HttpClients
@@ -12,6 +13,7 @@ import org.apache.hc.core5.http.ContentType
 import org.slf4j.Logger
 import org.slf4j.LoggerFactory
 
+@TypeChecked
 @jakarta.inject.Singleton
 class MailgunMailService implements SendMailService{
 
